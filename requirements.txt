@@ -1,0 +1,7 @@
+streamlit
+pypdf
+google-generativeai
+googletrans==4.0.0-rc1
+gtts
+Pillow
+python-dotenv
